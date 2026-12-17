@@ -1,8 +1,10 @@
-name = "v20251104"
+name = "home-sub"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
+workers_dev = false
+routes = [{ pattern = "sub.ddhome507c.top", custom_domain = true }]
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+[[kv_namespaces]]
+binding = "KV"
+id = "5e40db6efa7145cd9b5e19fc92c92779"
