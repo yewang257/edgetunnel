@@ -16,3 +16,9 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy --name home-sub
           wranglerVersion: "3"
+          secrets: |
+            ADMIN
+            KEY
+        env:
+          ADMIN: ${{ secrets.ADMIN }}
+          KEY: ${{ secrets.KEY }}
